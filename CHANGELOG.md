@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+- Update a transitive development dependency to its current release.
+
 ## [0.3.0] — 2026-10-27 — Street Level, On Your Phone, in Your Language
 
 - Show a Street Level view facing 359.5° or more as 0°. The viewer caption

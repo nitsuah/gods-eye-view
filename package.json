@@ -291,5 +291,10 @@
     "./tools/services": "./src/tools/services.js",
     "./view": "./src/view/index.js",
     "./agent/world-packet": "./src/agent/worldPacket.js"
+  },
+  "overrides": {
+    "js-beautify": {
+      "glob": "^14.0.6"
+    }
   }
 }
